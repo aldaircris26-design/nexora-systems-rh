@@ -56,7 +56,4 @@ Es un producto desarrollado en equipo. Desarrollé la interfaz y el respaldo de 
 ## Tecnologías
 React, Node.js, Express y PostgreSQL
 
-## Estado
-Demo disponible y en mejora continua. Lo que sigue es conectar el timbrado de los recibos de nómina con un proveedor autorizado por el SAT.
 
-Este repositorio es solo la presentación del producto.
